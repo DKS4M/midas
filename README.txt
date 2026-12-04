@@ -1,8 +1,5 @@
-MIDAS v0.4.1 Hybrid & Security
-Exporte backup antes de atualizar. Publique todos os arquivos na raiz do GitHub Pages.
-Requer tabelas e RLS do Hybrid já criadas. Cadastros públicos devem permanecer desativados.
-Meu espaço e Nosso espaço são separados; troca bloqueada enquanto houver alterações pendentes.
-Vox Bridge manual; link local por conta; opções de contexto desmarcadas.
-Backup AES-GCM/PBKDF2 com senha; backups antigos JSON aceitos apenas no espaço individual.
-Teste convite/recuperação, login de ambas as contas, isolamento, edição simultânea e backup antes de uso real.
-Não há integração automática com ChatGPT. Não publique senhas ou backups.
+MIDAS v0.5 Intelligent Radar
+Atualização baseada no pacote v0.4.1. Sem novas tabelas ou APIs pagas.
+Antes de publicar: exporte backups criptografados de ambos os espaços e guarde a versão anterior. Extraia este ZIP e substitua os arquivos na raiz do repositório GitHub Pages, incluindo radar.js. Aguarde a publicação e reabra o aplicativo. O cache PWA mudou para v050.
+Radar: cadastre oportunidades ou importe JSON pelo Vox Bridge. O campo opportunities é opcional no esquema version:1; respostas antigas continuam aceitas. Dados do Radar ficam em settings.radar da tabela já existente, separados por espaço. Score subjetivo: potencial 40%, baixo esforço 25%, baixo risco 25%, custo zero 10%. A pesquisa e importação são manuais. Não há coleta automática de vagas nem garantia de ganhos.
+Teste após publicar: login, troca de espaços, cadastro, filtros, conversão em projeto e missão, importação antiga e nova, sincronização entre contas, conflito e backup/restauração. Não execute testes destrutivos com dados reais. Testes locais realizados: sintaxe JS, score máximo, importação antiga/nova e rejeição de URL javascript. Não testado contra Supabase real nem em navegador móvel.
