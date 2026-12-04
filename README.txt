@@ -5,3 +5,5 @@ Radar: cadastre oportunidades ou importe JSON pelo Vox Bridge. O campo opportuni
 Teste após publicar: login, troca de espaços, cadastro, filtros, conversão em projeto e missão, importação antiga e nova, sincronização entre contas, conflito e backup/restauração. Não execute testes destrutivos com dados reais. Testes locais realizados: sintaxe JS, score máximo, importação antiga/nova e rejeição de URL javascript. Não testado contra Supabase real nem em navegador móvel.
 
  v0.5.2 Smart Update: verificação ao abrir, retornar e a cada minuto visível; atualização mediante confirmação; cache offline preservado. Na migração inicial, feche e reabra ou recarregue uma vez. Não há migração SQL.
+
+ v0.5.3 Radar UX: campos rotulados, escala de 1 a 5 com descrições, formulário responsivo e validação em português. Primeiro passo continua obrigatório. Sem alteração no esquema ou score. Cache v053. Testar em navegador após publicar.
