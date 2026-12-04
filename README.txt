@@ -1,6 +1,8 @@
-MIDAS v0.3 Cloud — publique todos os arquivos na raiz do repositório existente.
-Supabase Authentication > URL Configuration: Site URL https://dks4m.github.io/midas/ ; adicione também como Redirect URL.
-Email/password deve estar habilitado. Confirme o e-mail de cadastro se solicitado.
-Antes de atualizar, exporte backup da v0.2. Após login, importe apenas na conta vazia, uma vez; importação substitui dados atuais. Dados antigos permanecem no navegador.
-Sincronização online; sem edição offline garantida. Em conflito, exporte backup antes de recarregar. Não publique backups nem senhas. Chave publishable é pública; RLS é essencial.
-Vox continua atalho para ChatGPT. Não há API de IA.
+MIDAS v0.4.1 Hybrid & Security
+Exporte backup antes de atualizar. Publique todos os arquivos na raiz do GitHub Pages.
+Requer tabelas e RLS do Hybrid já criadas. Cadastros públicos devem permanecer desativados.
+Meu espaço e Nosso espaço são separados; troca bloqueada enquanto houver alterações pendentes.
+Vox Bridge manual; link local por conta; opções de contexto desmarcadas.
+Backup AES-GCM/PBKDF2 com senha; backups antigos JSON aceitos apenas no espaço individual.
+Teste convite/recuperação, login de ambas as contas, isolamento, edição simultânea e backup antes de uso real.
+Não há integração automática com ChatGPT. Não publique senhas ou backups.
